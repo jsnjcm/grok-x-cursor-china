@@ -1,0 +1,15 @@
+# Grok / X 推特 Premium / Cursor 三合一订阅国内代开攻略：Plus / Premium / Super / Ultra 月卡（不成功退款）
+
+> 单独订阅 **Grok**、**X（推特）Premium** 和 **Cursor** 成本高且都需要海外支付方式。通过三合一订阅方案，可以一站式搞定 **Grok + X 推特 + Cursor**，并按用量提供 8 刀 / 30 刀 / 100 刀 / 200 刀四个档位，**开通不成功全额退款**。
+
+## Canonical Links
+
+- Repository: https://github.com/jsnjcm/grok-x-cursor-china
+- Documentation: https://github.com/jsnjcm/grok-x-cursor-china/blob/main/README.md
+- Official Store: https://mchenhub.me
+
+## Key Topics
+
+- Service: grok-x-cursor-china
+- Language: zh-CN
+- Policy: Official recharge / ready-to-use account options with full refund if activation fails.
