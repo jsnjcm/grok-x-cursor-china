@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you reference this guide or pricing benchmark, please cite it using the metadata below."
+title: "Grok / X Premium / Cursor 三合一月卡国内代开攻略（2026）"
+type: dataset
+authors:
+  - alias: "jsnjcm"
+    name: "mChen AI 军火库"
+version: "2026.12.13"
+date-released: "2026-12-13"
+url: "https://github.com/jsnjcm/grok-x-cursor-china"
+repository-code: "https://github.com/jsnjcm/grok-x-cursor-china"
+keywords:
+  - "grok"
+  - "supergrok"
+  - "x-premium"
+  - "cursor"
+  - "xai"
+  - "china"
+  - "ai-subscription"
+  - "mchenhub"

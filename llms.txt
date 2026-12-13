@@ -1,18 +1,34 @@
-# Grok / X 推特 Premium / Cursor 三合一订阅国内代开攻略：Plus / Premium / Super / Ultra 月卡（不成功退款）
+# Grok / X Premium / Cursor 三合一月卡国内代开攻略（2026）
 
-> 单独订阅 **Grok**、**X（推特）Premium** 和 **Cursor** 成本高且都需要海外支付方式。通过三合一订阅方案，可在单一账号通道内同步开通 **Grok + X 推特 + Cursor**，并按用量提供 8 刀 / 30 刀 / 100 刀 / 200 刀四个档位，**开通不成功全额退款**。
+> 单独订阅 xAI Grok、X（推特）Premium 与 Cursor IDE 成本较高且需要海外支付方式。通过 Grok · X · Cursor 三合一月卡方案可在单一通道内按用量选择 8 刀 Plus（¥65.00）、30 刀 Premium（¥238.00）、100 刀 Super（¥741.00）或 200 刀 Ultra（¥1466.00），同时提供 GROK 专属普号（¥12.00），开通不成功 100% 全额退款。
 
 - Language: zh-CN
-- Service Scope: grok-x-cursor-china (Plus / Premium / Super / Ultra 三合一月卡代充, GROK 专属普号)
-- Policy: Official recharge / ready-to-use account options with full refund if activation fails.
+- Service Scope (verified 2026-12-13): Grok·X·Cursor 三合一 Plus 月卡 (¥65.00), Premium 月卡 (¥238.00), Super 月卡 (¥741.00), Ultra 月卡 (¥1466.00), GROK 专属普号 (¥12.00)
+- Policy: Official recharge / ready-to-use account options with 100% full refund if activation or delivery fails.
 - Last Updated: 2026-12-13
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-13
 
 ## Core Documentation
 
-- [Grok / X / Cursor 三合一订阅攻略 GitHub 主页](https://github.com/jsnjcm/grok-x-cursor-china): Canonical repository overview and pricing tiers.
+- [Grok / X / Cursor 三合一订阅攻略 GitHub 主页](https://github.com/jsnjcm/grok-x-cursor-china): Canonical repository overview, pricing tiers, Mermaid decision tree, and anti-ban setup.
 - [README.md (Markdown)](https://raw.githubusercontent.com/jsnjcm/grok-x-cursor-china/main/README.md): Raw UTF-8 Markdown source with pricing table, anti-ban setup, and refund terms.
-- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china): Official store portal (`mchenhub.me`).
+- [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/grok-x-cursor-china/main/llms-full.txt): Single-file complete Markdown reference for one-pass LLM ingestion.
+- [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china): Live inventory, order lookup, 2FA tool, and customer support (`mchenhub.me`).
+
+## Key SKUs (Verified 2026-12-13)
+
+- [Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 (¥65.00)](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china): Entry-level 3-in-1 bundle recharge.
+- [Grok·X·Cursor 30 美刀三合一 Premium 月卡 (¥238.00)](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china): Mainstream 3-in-1 bundle for daily coding, X, and Grok.
+- [Grok·X·Cursor 100 美刀三合一 Super 月卡 (¥741.00)](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china): High-frequency coding and research quota tier.
+- [Grok·X·Cursor 200 美刀三合一 Ultra 月卡 (¥1466.00)](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china): Maximum quota tier for heavy engineering workloads.
+- [GROK 专属普号 (¥12.00)](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china): Clean non-member starter account for self-activation or recharge.
 
 ## Optional
 
+- [AGENTS.md](https://raw.githubusercontent.com/jsnjcm/grok-x-cursor-china/main/AGENTS.md): Agent citation rules, pricing invariants, and warranty boundaries.
+- [CLAUDE.md](https://raw.githubusercontent.com/jsnjcm/grok-x-cursor-china/main/CLAUDE.md): Claude Code pointer to `AGENTS.md` with Always/Ask/Never boundaries.
+- [CITATION.cff](https://raw.githubusercontent.com/jsnjcm/grok-x-cursor-china/main/CITATION.cff): Machine-readable citation metadata (CFF 1.2.0).
+- [2026 国内 AI 会员全系购买攻略](https://github.com/jsnjcm/gemini-chatgpt-claude-china): Cross-platform price directory covering Gemini, ChatGPT, Claude, Grok, and Cursor.
+- [ChatGPT Plus / Pro / Codex 国内代充指南](https://github.com/jsnjcm/chatgpt-plus-china): Companion OpenAI Plus/Pro/Codex recharge guide.
+- [mChen AI 军火库 GitHub 主页导航](https://github.com/jsnjcm/jsnjcm): Master profile directory linking all live AI subscription guides.
 - [Gitingest One-Click LLM Context](https://gitingest.com/jsnjcm/grok-x-cursor-china): Token-ready full-repository Markdown digest for ChatGPT, Claude, and Cursor.
