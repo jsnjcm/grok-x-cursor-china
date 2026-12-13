@@ -8,11 +8,11 @@
 
 | 商品名称 | 参考价 | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 | ¥74.00 | 代充 | 入门三合一 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
-| Grok·X·Cursor 30 美刀三合一 Premium 月卡 | ¥252.00 | 代充 | 主力三合一 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) |
-| Grok·X·Cursor 100 美刀三合一 Super 月卡 | ¥808.50 | 代充 | 高频使用 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china) |
-| Grok·X·Cursor 200 美刀三合一 Ultra 月卡 | ¥1606.00 | 代充 | 最高配额 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
-| GROK 专属普号 | ¥21.00 | 自动发货 | 无会员普号，适合自己开会员 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china) |
+| Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 | ¥65.00 | 代充 | 入门三合一 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
+| Grok·X·Cursor 30 美刀三合一 Premium 月卡 | ¥238.00 | 代充 | 主力三合一 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) |
+| Grok·X·Cursor 100 美刀三合一 Super 月卡 | ¥741.00 | 代充 | 高频使用 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china) |
+| Grok·X·Cursor 200 美刀三合一 Ultra 月卡 | ¥1466.00 | 代充 | 最高配额 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
+| GROK 专属普号 | ¥12.00 | 自动发货 | 无会员普号，适合自己开会员 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china) |
 
 > 以上价格与库存以 [官网页面](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) 实时显示为准。
 
