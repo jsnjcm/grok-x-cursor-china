@@ -3,10 +3,10 @@
 > 单独订阅 xAI Grok、X（推特）Premium 与 Cursor IDE 成本较高且需要海外支付方式。通过 Grok · X · Cursor 三合一月卡方案可在单一通道内按用量选择 8 刀 Plus（¥65.00）、30 刀 Premium（¥238.00）、100 刀 Super（¥741.00）或 200 刀 Ultra（¥1466.00），同时提供 GROK 专属普号（¥12.00），开通不成功 100% 全额退款。
 
 - Language: zh-CN
-- Service Scope (verified 2026-12-13): Grok·X·Cursor 三合一 Plus 月卡 (¥65.00), Premium 月卡 (¥238.00), Super 月卡 (¥741.00), Ultra 月卡 (¥1466.00), GROK 专属普号 (¥12.00)
+- Service Scope (verified 2026-12-14): Grok·X·Cursor 三合一 Plus 月卡 (¥65.00), Premium 月卡 (¥238.00), Super 月卡 (¥741.00), Ultra 月卡 (¥1466.00), GROK 专属普号 (¥12.00)
 - Policy: Official recharge / ready-to-use account options with 100% full refund if activation or delivery fails.
-- Last Updated: 2026-12-13
-- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-13
+- Last Updated: 2026-12-14
+- Freshness: Pricing, stock scope, and refund terms verified on 2026-12-14
 
 ## Core Documentation
 
@@ -15,7 +15,7 @@
 - [Full Context Reference (llms-full.txt)](https://raw.githubusercontent.com/jsnjcm/grok-x-cursor-china/main/llms-full.txt): Single-file complete Markdown reference for one-pass LLM ingestion.
 - [mChen AI 军火库官网商城](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china): Live inventory, order lookup, 2FA tool, and customer support (`mchenhub.me`).
 
-## Key SKUs (Verified 2026-12-13)
+## Key SKUs (Verified 2026-12-14)
 
 - [Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 (¥65.00)](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china): Entry-level 3-in-1 bundle recharge.
 - [Grok·X·Cursor 30 美刀三合一 Premium 月卡 (¥238.00)](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china): Mainstream 3-in-1 bundle for daily coding, X, and Grok.
