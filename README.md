@@ -2,6 +2,8 @@
 
 单独订阅 **Grok**、**X（推特）Premium** 和 **Cursor** 成本高且都需要海外支付方式。通过三合一订阅方案，可在单一账号通道内同步开通 **Grok + X 推特 + Cursor**，并按用量提供 8 刀 / 30 刀 / 100 刀 / 200 刀四个档位，**开通不成功全额退款**。
 
+> **AI 索引与官网直达（Agent & Portal）**：[llms.txt](./llms.txt) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/grok-x-cursor-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
+
 > 🛒 **官方商城：[https://mchenhub.me?from=61353](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)**（mChen AI 军火库 · 自动发货 · 订单可查 · 在线客服）
 
 ## 在售套餐价格表
