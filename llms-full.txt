@@ -6,8 +6,8 @@
 - Canonical Repository: https://github.com/jsnjcm/grok-x-cursor-china
 - Official Store Portal: https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china
 - Agent & Portal Loop: llms.txt | llms-full.txt | AGENTS.md | https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china
-- Last Updated: 2026-12-15T08:00:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T00:00:00Z
+- Last Updated: 2026-12-15T14:00:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-15T06:00:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ---
@@ -203,7 +203,7 @@ Grok、X（x.com）与 Cursor IDE 对代理地区与多端登录隔离校验较�
 - **Cursor IDE 官方参考**：[Cursor 官方定价页（cursor.com/pricing）](https://cursor.com/pricing) ｜ [Cursor 官方文档（cursor.com/docs）](https://cursor.com/docs)
 - **xAI Grok 官方参考**：[xAI Grok 产品页（x.ai/grok）](https://x.ai/grok) ｜ [xAI 系统状态监控（status.x.ai）](https://status.x.ai/)
 - **X（推特）官方参考**：[X Premium 官方订阅说明（x.com/i/premium_sign_up）](https://x.com/i/premium_sign_up)
-- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) ｜ [llms.txt](./llms.txt) ｜ [AGENTS.md](./AGENTS.md)
+- **实时库存、自助查单与机器可读索引**：[mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) ｜ [English Guide (README.en.md)](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff)
 
 <a id="changelog"></a>
 ## 更新日志（Changelog）
