@@ -1,7 +1,7 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T14:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/grok-x-cursor-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
 
 Subscribe to **xAI Grok**, **X (Twitter) Premium**, and **Cursor IDE** in one bundle without overseas credit cards. Choose from **Plus $8 (¥65.00)**, **Premium $30 (¥238.00)**, **Super $100 (¥741.00)**, or **Ultra $200 (¥1,466.00)** monthly 3-in-1 recharges, plus **Dedicated Clean Grok Starter Accounts (¥12.00)**—all backed by a **100% full refund** if activation fails.
@@ -34,6 +34,31 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ### Official USD Benchmarks & Savings
 
 - **$8 / $30 / $100 / $200 Official USD Tiers**: Settled cleanly in RMB (**¥65.00 / ¥238.00 / ¥741.00 / ¥1,466.00**) with no foreign card rejection.
+
+<a id="comparison"></a>
+## Grok · X · Cursor 3-in-1 Tiers ($8 / $30 / $100 / $200) Comparison
+
+Start with the **$8 Plus Monthly (¥65.00)** for light Grok and X Premium access, pick **$30 Premium (¥238.00)** for daily **Cursor IDE** coding plus Grok/X, or step up to **$100 Super (¥741.00)** or **$200 Ultra (¥1,466.00)** for heavy Cursor Agent concurrency. Need a fresh account first? Pair with the **Dedicated Clean Grok Starter Account (¥12.00)**.
+
+| Bundle Tier | Reference Price | Delivery | Included Ecosystem | Recommended User Profile |
+| --- | --- | --- | --- | --- |
+| **Dedicated Clean Grok Starter** | ¥12.00 | Auto-Delivery | Clean unsubscribed base account | Preparing a fresh account before bundle recharge |
+| **$8 3-in-1 Plus Monthly** | ¥65.00 | Official Channel Top-Up | Entry Grok, X Premium & starter Cursor | Light daily AI chat & X Blue verification |
+| **$30 3-in-1 Premium Monthly** | ¥238.00 | Official Channel Top-Up | Mainstream Grok + X + Cursor IDE | Everyday full-stack coding & social research |
+| **$100 3-in-1 Super Monthly** | ¥741.00 | Official Channel Top-Up | High-quota Cursor Agent & Grok Super | Intensive engineering & multi-file agent runs |
+| **$200 3-in-1 Ultra Monthly** | ¥1,466.00 | Official Channel Top-Up | Maximum Grok, X & Cursor allocation | Heavy production teams & sustained concurrency |
+
+<a id="compatibility"></a>
+## Grok, X Premium & Cursor IDE Compatibility Matrix
+
+X (`x.com`), xAI Grok, and Cursor IDE validate authentication domains and session consistency separately. Enable Global/TUN proxy mode on a clean US or JP static residential IP before logging in.
+
+| Compatibility Dimension | Recommended Configuration | Risk & Troubleshooting Warning |
+| --- | --- | --- |
+| **Supported Clients** | Grok Web/App, X (`x.com`) Web/iOS/Android, Cursor IDE desktop client | Avoid simultaneous multi-country logins across devices |
+| **Proxy Region** | Dedicated US or JP static residential IP (`loc=US` / `loc=JP`, `warp=off`) | Strictly avoid HK nodes, mainland direct links & shared free VPNs |
+| **Proxy Routing Mode** | Global / TUN mode covering X, xAI, and Cursor auth endpoints | Partial rule-mode routing triggers IP jumps and security locks |
+| **Browser Isolation** | Dedicated Chrome profile or anti-detect container (one profile per account) | Never switch multiple X/Grok accounts in the same browser session |
 
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
