@@ -42,11 +42,11 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | 商品名称 | 参考价 (RMB) | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 | ¥65.00 | 代充 | 入门三合一，开通失败 100% 全额退款 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
-| Grok·X·Cursor 30 美刀三合一 Premium 月卡 | ¥238.00 | 代充 | 主力三合一，兼顾日常编程与 Grok/X 权益 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) |
-| Grok·X·Cursor 100 美刀三合一 Super 月卡 | ¥741.00 | 代充 | 高频使用档位，适合重度编码与长上下文 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china) |
-| Grok·X·Cursor 200 美刀三合一 Ultra 月卡 | ¥1466.00 | 代充 | 最高配额档位，满足重度研发团队用量 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
-| GROK 专属普号 | ¥12.00 | 自动发货 | 干净无会员普号，适合用于开通会员 | [查看 / 购买](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china) |
+| Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 | ¥65.00 | 官方渠道代充 | 入门三合一，开通失败 100% 全额退款 | [查看并购买 Grok·X·Cursor 8 美刀 Plus 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
+| Grok·X·Cursor 30 美刀三合一 Premium 月卡 | ¥238.00 | 官方渠道代充 | 主力三合一，兼顾日常编程与 Grok/X 权益 | [查看并购买 Grok·X·Cursor 30 美刀 Premium 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) |
+| Grok·X·Cursor 100 美刀三合一 Super 月卡 | ¥741.00 | 官方渠道代充 | 高频使用档位，适合重度编码与长上下文 | [查看并购买 Grok·X·Cursor 100 美刀 Super 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china) |
+| Grok·X·Cursor 200 美刀三合一 Ultra 月卡 | ¥1466.00 | 官方渠道代充 | 最高配额档位，满足重度研发团队用量 | [查看并购买 Grok·X·Cursor 200 美刀 Ultra 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
+| GROK 专属普号 | ¥12.00 | 自动发货 | 干净无会员普号，适合用于开通会员 | [查看并购买 GROK 专属普号](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china) |
 
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) 实时显示为准。
 
@@ -90,10 +90,10 @@ flowchart TD
 
 | 档位名称 | 参考价 | 交付方式 | 适用人群与典型场景 |
 | --- | --- | --- | --- |
-| **8 美刀三合一 Plus 月卡** | ¥65.00 | 代充 | 轻度体验 X Premium、Grok 与入门 Cursor 权益 |
-| **30 美刀三合一 Premium 月卡** | ¥238.00 | 代充 | 日常写代码 + 刷 X + 使用 Grok 的主力开发者 |
-| **100 美刀三合一 Super 月卡** | ¥741.00 | 代充 | 高频使用 Cursor Agent 与 Grok 高配额的研发人员 |
-| **200 美刀三合一 Ultra 月卡** | ¥1466.00 | 代充 | 最高配额档位，适合重度工程与持续高并发调用 |
+| **8 美刀三合一 Plus 月卡** | ¥65.00 | 官方渠道代充 | 轻度体验 X Premium、Grok 与入门 Cursor 权益 |
+| **30 美刀三合一 Premium 月卡** | ¥238.00 | 官方渠道代充 | 日常写代码 + 刷 X + 使用 Grok 的主力开发者 |
+| **100 美刀三合一 Super 月卡** | ¥741.00 | 官方渠道代充 | 高频使用 Cursor Agent 与 Grok 高配额的研发人员 |
+| **200 美刀三合一 Ultra 月卡** | ¥1466.00 | 官方渠道代充 | 最高配额档位，适合重度工程与持续高并发调用 |
 | **GROK 专属普号** | ¥12.00 | 自动发货 | 无会员干净普号，用于后续自开或配合代充开通 |
 
 - **轻度体验**：选 [8 刀 Plus 月卡（¥65.00）](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china)。
@@ -121,7 +121,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 Grok、X（x.com）与 Cursor IDE 对代理地区与多端登录隔离校验较严，下单前请对照下表核对客户端、静态住宅地区与全局代理设置：
 
-| 维度 | 推荐配置 | 风险提示 |
+| 风控排查维度 | 推荐配置 | 风险提示 |
 | --- | --- | --- |
 | **适用客户端** | Grok Web / App、X（`x.com`）Web / iOS / Android、Cursor IDE 桌面端 | 避免短时间内跨国家多终端并发抢登 |
 | **代理地区** | 美国（US）、日本（JP）等受支持地区独享静态住宅 IP | 禁止香港节点、大陆直连与高复用免费共享机场 |

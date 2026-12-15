@@ -25,11 +25,11 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Grok · X · Cursor $8 3-in-1 Plus Monthly | **¥65.00** | Top-Up | Entry 3-in-1 bundle; 100% refund on activation failure | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
-| Grok · X · Cursor $30 3-in-1 Premium Monthly | **¥238.00** | Top-Up | Mainstream coding + Grok/X bundle | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) |
-| Grok · X · Cursor $100 3-in-1 Super Monthly | **¥741.00** | Top-Up | High-frequency coding and long-context tier | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china) |
-| Grok · X · Cursor $200 3-in-1 Ultra Monthly | **¥1,466.00** | Top-Up | Maximum quota tier for heavy engineering teams | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
-| Dedicated Clean Grok Starter Account | **¥12.00** | Auto-Delivery | Clean unsubscribed account ready for bundle activation | [Order / View](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china) |
+| Grok · X · Cursor $8 3-in-1 Plus Monthly | **¥65.00** | Official Channel Top-Up | Entry 3-in-1 bundle; 100% refund on activation failure | [Order Grok · X · Cursor $8 3-in-1 Plus Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
+| Grok · X · Cursor $30 3-in-1 Premium Monthly | **¥238.00** | Official Channel Top-Up | Mainstream coding + Grok/X bundle | [Order Grok · X · Cursor $30 3-in-1 Premium Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) |
+| Grok · X · Cursor $100 3-in-1 Super Monthly | **¥741.00** | Official Channel Top-Up | High-frequency coding and long-context tier | [Order Grok · X · Cursor $100 3-in-1 Super Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china) |
+| Grok · X · Cursor $200 3-in-1 Ultra Monthly | **¥1,466.00** | Official Channel Top-Up | Maximum quota tier for heavy engineering teams | [Order Grok · X · Cursor $200 3-in-1 Ultra Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
+| Dedicated Clean Grok Starter Account | **¥12.00** | Auto-Delivery | Clean unsubscribed account ready for bundle activation | [Order Dedicated Clean Grok Starter Account](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china) |
 
 ### Official USD Benchmarks & Savings
 
