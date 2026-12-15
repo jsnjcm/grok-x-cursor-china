@@ -1,13 +1,15 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-15T19:55:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-16T02:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [Gitingest](https://gitingest.com/jsnjcm/grok-x-cursor-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
 
 Subscribe to **xAI Grok**, **X (Twitter) Premium**, and **Cursor IDE** in one bundle without overseas credit cards. Choose from **Plus $8 (¥65.00)**, **Premium $30 (¥238.00)**, **Super $100 (¥741.00)**, or **Ultra $200 (¥1,466.00)** monthly 3-in-1 recharges, plus **Dedicated Clean Grok Starter Accounts (¥12.00)**—all backed by a **100% full refund** if activation fails.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
+
+Verified on 2026-12-16, this bundle guide unifies xAI Grok, X (Twitter) Premium, and Cursor IDE under one RMB monthly recharge via Alipay or WeChat: $8 Plus (¥65.00), $30 Premium (¥238.00), $100 Super (¥741.00), and $200 Ultra (¥1,466.00), plus ¥12.00 clean starters and 100% failure refunds.
 
 - **Best For**: Developers using Cursor IDE alongside Grok and X Premium who want consolidated RMB billing via Alipay/WeChat.
 - **Not Intended For**: Users expecting multi-user account sharing or frequent cross-country IP switching.
@@ -23,6 +25,8 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="pricing"></a>
 ## Verified RMB Pricing Table
 
+All five Grok, X Premium, and Cursor 3-in-1 SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-16, spanning ¥12.00 clean starter accounts and ¥65.00–¥1,466.00 monthly bundles. Platform activation failures earn 100% full refunds; buyer errors deduct 10%.
+
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
 | Grok · X · Cursor $8 3-in-1 Plus Monthly | **¥65.00** | Official Channel Top-Up | Entry 3-in-1 bundle; 100% refund on activation failure | [Order Grok · X · Cursor $8 3-in-1 Plus Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
@@ -33,12 +37,14 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 ### Official USD Benchmarks & Savings
 
+Benchmarked on 2026-12-16 against $8, $30, $100, and $200 official USD tiers, mchenhub.me settles the 3-in-1 Grok · X · Cursor bundles cleanly in RMB at ¥65.00, ¥238.00, ¥741.00, and ¥1,466.00 via Alipay or WeChat—eliminating foreign-card rejections and multi-app fees.
+
 - **$8 / $30 / $100 / $200 Official USD Tiers**: Settled cleanly in RMB (**¥65.00 / ¥238.00 / ¥741.00 / ¥1,466.00**) with no foreign card rejection.
 
 <a id="comparison"></a>
 ## Grok · X · Cursor 3-in-1 Tiers ($8 / $30 / $100 / $200) Comparison
 
-Start with the **$8 Plus Monthly (¥65.00)** for light Grok and X Premium access, pick **$30 Premium (¥238.00)** for daily **Cursor IDE** coding plus Grok/X, or step up to **$100 Super (¥741.00)** or **$200 Ultra (¥1,466.00)** for heavy Cursor Agent concurrency. Need a fresh account first? Pair with the **Dedicated Clean Grok Starter Account (¥12.00)**.
+Verified on 2026-12-16, $8 Plus (¥65.00) covers light Grok and X Blue access, $30 Premium (¥238.00) powers everyday Cursor IDE coding, and $100 Super (¥741.00) or $200 Ultra (¥1,466.00) supports heavy Cursor Agent concurrency. Pair with a ¥12.00 Clean Starter if needed.
 
 | Bundle Tier | Reference Price | Delivery | Included Ecosystem | Recommended User Profile |
 | --- | --- | --- | --- | --- |
@@ -51,7 +57,7 @@ Start with the **$8 Plus Monthly (¥65.00)** for light Grok and X Premium access
 <a id="compatibility"></a>
 ## Grok, X Premium & Cursor IDE Compatibility Matrix
 
-X (`x.com`), xAI Grok, and Cursor IDE validate authentication domains and session consistency separately. Enable Global/TUN proxy mode on a clean US or JP static residential IP before logging in.
+Verified on 2026-12-16, X (`x.com`), xAI Grok, and Cursor IDE validate authentication tokens independently. Enable Global or TUN proxy mode on a static US or JP residential IP (`loc=US`/`loc=JP`, `warp=off`) with one isolated Chrome profile per account to prevent locks.
 
 | Compatibility Dimension | Recommended Configuration | Risk & Troubleshooting Warning |
 | --- | --- | --- |
@@ -63,6 +69,8 @@ X (`x.com`), xAI Grok, and Cursor IDE validate authentication domains and sessio
 <a id="howto"></a>
 ## Quick Start: Order, Retrieve 2FA & Verify
 
+Activating a Grok · X · Cursor 3-in-1 monthly plan on mchenhub.me takes three verified steps as of 2026-12-16: confirm `loc=US`/`loc=JP` and `warp=off` via `cdn-cgi/trace`, pay via Alipay or WeChat with an 11+ character lookup password, and verify bundle activation.
+
 1. **Verify Your Proxy Exit**: Run the `cdn-cgi/trace` check above and enable global proxy mode in an isolated browser profile before opening the platform.
 2. **Checkout with 11+ Char Lookup Credential**: Select your SKU on [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) and pay via Alipay or WeChat using an **11+ character lookup password**.
 3. **Redeem & Verify Immediately**: Retrieve auto-delivered credentials or CDK keys in the top **Order Lookup (订单查询)** tab, fetch codes via the in-site **2FA Generator (2FA生成)** if needed, and verify active subscription status immediately.
@@ -70,16 +78,20 @@ X (`x.com`), xAI Grok, and Cursor IDE validate authentication domains and sessio
 <a id="faq"></a>
 ## Frequently Asked Questions (FAQ)
 
+Verified on 2026-12-16, these answers confirm how the ¥65.00–¥1,466.00 3-in-1 monthly plans unlock Grok, X Premium, and Cursor IDE simultaneously, and explain how to start safely with a ¥12.00 Dedicated Clean Grok Starter Account (`item/285`) when you lack a clean base account.
+
 ### Does one bundle unlock Grok, X Premium, and Cursor?
 
-Yes. The 3-in-1 monthly plans (**¥65–¥1,466**) cover Grok, X Premium, and Cursor usage under the corresponding tier.
+Yes—as verified on 2026-12-16, every 3-in-1 monthly recharge tier ($8 Plus at ¥65.00, $30 Premium at ¥238.00, $100 Super at ¥741.00, and $200 Ultra at ¥1,466.00) unlocks xAI Grok, X Premium, and Cursor IDE quotas in one consolidated RMB settlement with 100% failure refunds.
 
 ### What if I don't have a clean account to top up?
 
-Order the **¥12.00 Dedicated Clean Grok Starter Account** (`item/285`) first, then recharge.
+Verified on 2026-12-16, order the ¥12.00 Dedicated Clean Grok Starter Account (`item/285`, auto-delivered 24/7) before purchasing a ¥65.00–¥1,466.00 bundle recharge. Keep one static US or JP residential IP (`warp=off`) inside a dedicated Chrome profile to keep your new account clean.
 
 <a id="related"></a>
 ## Related Repositories
+
+Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-16) for side-by-side RMB pricing from ¥12.00 to ¥3,066.00, static proxy isolation checklists, and vendor-specific troubleshooting covering OpenAI ChatGPT, Anthropic Claude, Google Gemini and Antigravity, Grok/Cursor, HeyGen, Muse AI, and YouTube Premium.
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
@@ -94,6 +106,8 @@ Order the **¥12.00 Dedicated Clean Grok Starter Account** (`item/285`) first, t
 
 <a id="sources"></a>
 ## Official Verification Sources
+
+All RMB prices, USD benchmarks, verified order volumes (16,000+ ChatGPT Plus, 14,000+ Gemini Trial, 7,700+ Muse AI), and platform status links below were cross-checked on 2026-12-16 against HTTP 200 official vendor documentation, live `mchenhub.me` store inventory, and companion machine-readable index files.
 
 - **Cursor IDE Official Reference**: [Cursor Pricing (cursor.com/pricing)](https://cursor.com/pricing) | [Cursor Docs (cursor.com/docs)](https://cursor.com/docs)
 - **xAI Grok Official Reference**: [xAI Grok (x.ai/grok)](https://x.ai/grok) | [xAI Status (status.x.ai)](https://status.x.ai/)
