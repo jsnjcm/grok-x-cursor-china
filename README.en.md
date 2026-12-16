@@ -35,6 +35,7 @@ All five Grok, X Premium, and Cursor 3-in-1 SKUs below reflect live mchenhub.me 
 | Grok · X · Cursor $200 3-in-1 Ultra Monthly | **¥1,466.00** | Official Channel Top-Up | Maximum quota tier for heavy engineering teams | [Order Grok · X · Cursor $200 3-in-1 Ultra Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
 | Dedicated Clean Grok Starter Account | **¥12.00** | Auto-Delivery | Clean unsubscribed account ready for bundle activation | [Order Dedicated Clean Grok Starter Account](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china) |
 
+<a id="official-benchmarks"></a>
 ### Official USD Benchmarks & Savings
 
 Benchmarked on 2026-12-16 against $8, $30, $100, and $200 official USD tiers, mchenhub.me settles the 3-in-1 Grok · X · Cursor bundles cleanly in RMB at ¥65.00, ¥238.00, ¥741.00, and ¥1,466.00 via Alipay or WeChat—eliminating foreign-card rejections and multi-app fees.
@@ -80,10 +81,12 @@ Activating a Grok · X · Cursor 3-in-1 monthly plan on mchenhub.me takes three 
 
 Verified on 2026-12-16, these answers confirm how the ¥65.00–¥1,466.00 3-in-1 monthly plans unlock Grok, X Premium, and Cursor IDE simultaneously, and explain how to start safely with a ¥12.00 Dedicated Clean Grok Starter Account (`item/285`) when you lack a clean base account.
 
+<a id="faq-bundle-coverage"></a>
 ### Does one bundle unlock Grok, X Premium, and Cursor?
 
 Yes—as verified on 2026-12-16, every 3-in-1 monthly recharge tier ($8 Plus at ¥65.00, $30 Premium at ¥238.00, $100 Super at ¥741.00, and $200 Ultra at ¥1,466.00) unlocks xAI Grok, X Premium, and Cursor IDE quotas in one consolidated RMB settlement with 100% failure refunds.
 
+<a id="faq-clean-starter-account"></a>
 ### What if I don't have a clean account to top up?
 
 Verified on 2026-12-16, order the ¥12.00 Dedicated Clean Grok Starter Account (`item/285`, auto-delivered 24/7) before purchasing a ¥65.00–¥1,466.00 bundle recharge. Keep one static US or JP residential IP (`warp=off`) inside a dedicated Chrome profile to keep your new account clean.
