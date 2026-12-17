@@ -1,7 +1,7 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026)
 
 > **Language**: [简体中文 (主文档)](./README.md) ｜ **English**
-> **Last Updated**: 2026-12-17T08:00:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
+> **Last Updated**: 2026-12-17T13:25:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/grok-x-cursor-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/grok-x-cursor-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/grok-x-cursor-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
 
 Subscribing separately to **xAI Grok**, **X (Twitter) Premium**, and **Cursor IDE** requires foreign credit cards and steep combined monthly fees. Order a **Grok · X · Cursor 3-in-1 Monthly Recharge** via Alipay or WeChat Pay on **mChen AI Store (mchenhub.me)**: **Plus $8 (¥65.00)**, **Premium $30 (¥238.00)**, **Super $100 (¥741.00)**, or **Ultra $200 (¥1,466.00)**, plus **Dedicated Clean Grok Starter Accounts (¥12.00)**. Before activating, run our `cdn-cgi/trace` check to verify a clean US/JP residential IP in global proxy mode and configure an 11+ character order lookup password. Activation or delivery failures receive a **100% full refund**, while buyer-error tier changes on unused keys carry a **10%** fee.
@@ -99,6 +99,8 @@ Verified on 2026-12-17, order the ¥12.00 Dedicated Clean Grok Starter Account (
 ## Related Repositories
 
 Explore verified sibling guides across the `jsnjcm/*` catalog (synced 2026-12-17) for side-by-side RMB pricing from ¥12.00 to ¥3,066.00, static proxy isolation checklists, and vendor-specific troubleshooting covering OpenAI ChatGPT, Anthropic Claude, Google Gemini and Antigravity, Grok/Cursor, HeyGen, Muse AI, and YouTube Premium.
+
+> 🔥 **Featured Ready-to-Use Finished Account**: [**Muse AI Finished Account (10/300B Quota)**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · **24/7 Auto-Delivery** · **7,700+ Orders Fulfilled** · In-site 2FA Generator & **1-Hour Post-Delivery First-Login Warranty** (100% full refund on delivery/login failure) | [View Muse AI Account Guide](https://github.com/jsnjcm/muse-ai-account)
 
 - [mChen AI Master Directory & Live RMB Pricing Index (jsnjcm)](https://github.com/jsnjcm/jsnjcm)
 - [2026 All-in-One Overseas AI Membership Comparison Guide (Gemini / ChatGPT / Claude / Cursor)](https://github.com/jsnjcm/gemini-chatgpt-claude-china)
