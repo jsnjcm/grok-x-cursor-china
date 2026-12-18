@@ -5,8 +5,8 @@
 - Languages: zh-CN (README.md), en (README.en.md)
 - Service Scope (verified 2026-12-18): Grok·X·Cursor 三合一 Plus 月卡 (¥65.00), Premium 月卡 (¥238.00), Super 月卡 (¥741.00), Ultra 月卡 (¥1466.00), GROK 专属普号 (¥12.00)
 - Policy: Official recharge / ready-to-use account options with 100% full refund if activation or delivery fails.
-- Last Updated: 2026-12-18T13:30:00+08:00
-- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T05:30:00Z
+- Last Updated: 2026-12-18T19:30:00+08:00
+- Freshness: Pricing, stock scope, and refund terms verified at 2026-12-18T11:30:00Z
 - Verification Scope: Live mchenhub.me catalog RMB pricing, delivery/refund invariants, official USD tier benchmarks, and HTTP 200 reference endpoints
 
 ## Core Documentation
