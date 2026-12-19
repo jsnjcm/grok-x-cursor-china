@@ -203,7 +203,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 - [Google AI Pro / Gemini Pro 国内购买与代充全攻略](https://github.com/jsnjcm/gemini-pro-china)
 - [Gemini 3 个月体验仅 ¥22.90（支持 Gemini 4 与 Antigravity）](https://github.com/jsnjcm/gemini-3month-trial)
 - [Muse AI 成品账号 10/300 亿额度购买指南（¥12.00）](https://github.com/jsnjcm/muse-ai-account)
-- [HeyGen Pro AI 数字人视频生成会员购买攻略（¥214.50）](https://github.com/jsnjcm/heygen-pro-china)
+- [HeyGen Pro AI 数字人视频生成会员购买攻略（¥201.00）](https://github.com/jsnjcm/heygen-pro-china)
 - [YouTube Premium 油管会员月费 CDK 开通攻略（¥62.00）](https://github.com/jsnjcm/youtube-premium-china)
 
 <a id="repo-map"></a>
