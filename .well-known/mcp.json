@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "mcp_version": "1.0",
+  "server_name": "io.gitmcp/jsnjcm/grok-x-cursor-china",
+  "server_version": "2026.12.19",
+  "description": "Bilingual (zh-CN / en) guide for Grok, X Premium, and Cursor IDE 3-in-1 monthly official channel top-ups ($8 Plus ¥65.00, $30 Premium ¥238.00, $100 Super ¥741.00, $200 Ultra ¥1,466.00) and Dedicated Clean Grok Starter Accounts (¥12.00).",
+  "url": "https://gitmcp.io/jsnjcm/grok-x-cursor-china",
+  "transport": "http",
+  "endpoints": {
+    "streamable_http": "https://gitmcp.io/jsnjcm/grok-x-cursor-china"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
+  "authentication": {
+    "required": false
+  }
+}
