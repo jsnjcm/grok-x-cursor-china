@@ -4,14 +4,14 @@
 > **Last Updated**: 2026-12-20T07:35:00+08:00 ｜ **Verification Scope**: Live `mchenhub.me` RMB pricing, delivery/refund invariants, and HTTP 200 official endpoints
 > **Agent & Portal**: [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [SKILL.md](./SKILL.md) | [examples/check-proxy-exit.sh](./examples/check-proxy-exit.sh) | [examples/check-proxy-exit.ps1](./examples/check-proxy-exit.ps1) | [CITATION.cff](./CITATION.cff) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest](https://gitingest.com/jsnjcm/grok-x-cursor-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/grok-x-cursor-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/grok-x-cursor-china) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
 
-Subscribing separately to **xAI Grok**, **X (Twitter) Premium**, and **Cursor IDE** requires foreign credit cards and steep combined monthly fees. Order a **Grok · X · Cursor 3-in-1 Monthly Recharge** via Alipay or WeChat Pay on **mChen AI Store (mchenhub.me)**: **Plus $8 (¥65.00)**, **Premium $30 (¥238.00)**, **Super $100 (¥741.00)**, or **Ultra $200 (¥1,466.00)**, plus **Dedicated Clean Grok Starter Accounts (¥12.00)**.
+Subscribing separately to **xAI Grok**, **X (Twitter) Premium**, and **Cursor IDE** requires foreign credit cards and steep combined monthly fees. Order a **Grok · X · Cursor 3-in-1 Monthly Recharge** via Alipay or WeChat Pay on **mChen AI Store (mchenhub.me)**: **Plus $8 (¥59.00)**, **Premium $30 (¥238.00)**, **Super $100 (¥741.00)**, or **Ultra $200 (¥1,466.00)**, plus **Dedicated Clean Grok Starter Accounts (¥12.00)**.
 
 Before activating, run our `cdn-cgi/trace` check to verify a clean US/JP residential IP in global proxy mode and configure an 11+ character order lookup password. Activation or delivery failures receive a **100% full refund**, while buyer-error tier changes on unused keys carry a **10%** fee.
 
 <a id="tldr"></a>
 ## Quick Summary (TL;DR) & Scope
 
-Verified on 2026-12-20, this bundle guide unifies xAI Grok, X (Twitter) Premium, and Cursor IDE under one RMB monthly recharge via Alipay or WeChat: $8 Plus (¥65.00), $30 Premium (¥238.00), $100 Super (¥741.00), and $200 Ultra (¥1,466.00), plus ¥12.00 clean starters and 100% failure refunds.
+Verified on 2026-12-20, this bundle guide unifies xAI Grok, X (Twitter) Premium, and Cursor IDE under one RMB monthly recharge via Alipay or WeChat: $8 Plus (¥59.00), $30 Premium (¥238.00), $100 Super (¥741.00), and $200 Ultra (¥1,466.00), plus ¥12.00 clean starters and 100% failure refunds.
 
 - **Best For**: Developers using Cursor IDE alongside Grok and X Premium who want consolidated RMB billing via Alipay/WeChat.
 - **Not Intended For**: Users expecting multi-user account sharing or frequent cross-country IP switching.
@@ -33,11 +33,11 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="pricing"></a>
 ## How Much Does the Grok, X Premium & Cursor 3-in-1 Plan Cost?
 
-All five Grok, X Premium, and Cursor 3-in-1 SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-17, spanning ¥12.00 clean starter accounts and ¥65.00–¥1,466.00 monthly bundles. Platform activation failures earn 100% full refunds; buyer errors deduct 10%.
+All five Grok, X Premium, and Cursor 3-in-1 SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-17, spanning ¥12.00 clean starter accounts and ¥59.00–¥1,466.00 monthly bundles. Platform activation failures earn 100% full refunds; buyer errors deduct 10%.
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
 | --- | --- | --- | --- | --- |
-| Grok · X · Cursor $8 3-in-1 Plus Monthly | **¥65.00** | Official Channel Top-Up | Entry 3-in-1 bundle; 100% refund on activation failure | [Order Grok · X · Cursor $8 3-in-1 Plus Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
+| Grok · X · Cursor $8 3-in-1 Plus Monthly | **¥59.00** | Official Channel Top-Up | Entry 3-in-1 bundle; 100% refund on activation failure | [Order Grok · X · Cursor $8 3-in-1 Plus Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
 | Grok · X · Cursor $30 3-in-1 Premium Monthly | **¥238.00** | Official Channel Top-Up | Mainstream coding + Grok/X bundle | [Order Grok · X · Cursor $30 3-in-1 Premium Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) |
 | Grok · X · Cursor $100 3-in-1 Super Monthly | **¥741.00** | Official Channel Top-Up | High-frequency coding and long-context tier | [Order Grok · X · Cursor $100 3-in-1 Super Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china) |
 | Grok · X · Cursor $200 3-in-1 Ultra Monthly | **¥1,466.00** | Official Channel Top-Up | Maximum quota tier for heavy engineering teams | [Order Grok · X · Cursor $200 3-in-1 Ultra Monthly](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
@@ -46,19 +46,19 @@ All five Grok, X Premium, and Cursor 3-in-1 SKUs below reflect live mchenhub.me 
 <a id="official-benchmarks"></a>
 ### How Do RMB Prices Compare to Official X Premium, xAI & Cursor Tiers?
 
-Benchmarked on 2026-12-19 against [Cursor Pricing](https://www.cursor.com/pricing), [X Premium](https://x.com/i/premium_sign_up), and [xAI Grok](https://x.ai/grok) ($8–$200 USD tiers), mchenhub.me settles the 3-in-1 Grok · X · Cursor bundles cleanly in RMB at ¥65.00, ¥238.00, ¥741.00, and ¥1,466.00 via Alipay or WeChat—eliminating foreign-card rejections and multi-app fees.
+Benchmarked on 2026-12-19 against [Cursor Pricing](https://www.cursor.com/pricing), [X Premium](https://x.com/i/premium_sign_up), and [xAI Grok](https://x.ai/grok) ($8–$200 USD tiers), mchenhub.me settles the 3-in-1 Grok · X · Cursor bundles cleanly in RMB at ¥59.00, ¥238.00, ¥741.00, and ¥1,466.00 via Alipay or WeChat—eliminating foreign-card rejections and multi-app fees.
 
-- **$8 / $30 / $100 / $200 Official USD Tiers**: Settled cleanly in RMB (**¥65.00 / ¥238.00 / ¥741.00 / ¥1,466.00**) with no foreign card rejection.
+- **$8 / $30 / $100 / $200 Official USD Tiers**: Settled cleanly in RMB (**¥59.00 / ¥238.00 / ¥741.00 / ¥1,466.00**) with no foreign card rejection.
 
 <a id="comparison"></a>
 ## How to Choose Among the $8, $30, $100, and $200 3-in-1 Tiers?
 
-Verified on 2026-12-19 per [Cursor Pricing](https://www.cursor.com/pricing), [X Premium](https://x.com/i/premium_sign_up), and [xAI Grok](https://x.ai/grok), $8 Plus (¥65.00) covers light Grok and X Blue access, $30 Premium (¥238.00) powers everyday Cursor IDE coding, and $100 Super (¥741.00) or $200 Ultra (¥1,466.00) supports heavy Cursor Agent concurrency. Pair with a ¥12.00 Clean Starter if needed.
+Verified on 2026-12-19 per [Cursor Pricing](https://www.cursor.com/pricing), [X Premium](https://x.com/i/premium_sign_up), and [xAI Grok](https://x.ai/grok), $8 Plus (¥59.00) covers light Grok and X Blue access, $30 Premium (¥238.00) powers everyday Cursor IDE coding, and $100 Super (¥741.00) or $200 Ultra (¥1,466.00) supports heavy Cursor Agent concurrency. Pair with a ¥12.00 Clean Starter if needed.
 
 | Bundle Tier | Reference Price | Delivery | Included Ecosystem | Recommended User Profile |
 | --- | --- | --- | --- | --- |
 | **Dedicated Clean Grok Starter** | ¥12.00 | Auto-Delivery | Clean unsubscribed base account | Preparing a fresh account before bundle recharge |
-| **$8 3-in-1 Plus Monthly** | ¥65.00 | Official Channel Top-Up | Entry Grok, X Premium & starter Cursor | Light daily AI chat & X Blue verification |
+| **$8 3-in-1 Plus Monthly** | ¥59.00 | Official Channel Top-Up | Entry Grok, X Premium & starter Cursor | Light daily AI chat & X Blue verification |
 | **$30 3-in-1 Premium Monthly** | ¥238.00 | Official Channel Top-Up | Mainstream Grok + X + Cursor IDE | Everyday full-stack coding & social research |
 | **$100 3-in-1 Super Monthly** | ¥741.00 | Official Channel Top-Up | High-quota Cursor Agent & Grok Super | Intensive engineering & multi-file agent runs |
 | **$200 3-in-1 Ultra Monthly** | ¥1,466.00 | Official Channel Top-Up | Maximum Grok, X & Cursor allocation | Heavy production teams & sustained concurrency |
@@ -87,19 +87,19 @@ Activating a Grok · X · Cursor 3-in-1 monthly plan on mchenhub.me takes three 
 <a id="faq"></a>
 ## Frequently Asked Questions (FAQ)
 
-Verified on 2026-12-20, these answers confirm how the ¥65.00–¥1,466.00 3-in-1 monthly plans unlock Grok, X Premium, and Cursor IDE simultaneously, and explain how to start safely with a ¥12.00 Dedicated Clean Grok Starter Account (`item/285`) when you lack a clean base account.
+Verified on 2026-12-20, these answers confirm how the ¥59.00–¥1,466.00 3-in-1 monthly plans unlock Grok, X Premium, and Cursor IDE simultaneously, and explain how to start safely with a ¥12.00 Dedicated Clean Grok Starter Account (`item/285`) when you lack a clean base account.
 
-- **Blackbird-Indexed Error Signatures**: `"Your card has been declined"`, `"Your payment method was declined"`, `"This region is not supported"`, and `"Too many requests"` (SKUs `item/499` ¥65.00, `item/501` ¥238.00, `item/502` ¥741.00, `item/503` ¥1,466.00, `item/285` ¥12.00).
+- **Blackbird-Indexed Error Signatures**: `"Your card has been declined"`, `"Your payment method was declined"`, `"This region is not supported"`, and `"Too many requests"` (SKUs `item/499` ¥59.00, `item/501` ¥238.00, `item/502` ¥741.00, `item/503` ¥1,466.00, `item/285` ¥12.00).
 
 <a id="faq-bundle-coverage"></a>
 ### Does one bundle unlock Grok, X Premium, and Cursor?
 
-Yes—as verified on 2026-12-17, every 3-in-1 monthly recharge tier ($8 Plus at ¥65.00, $30 Premium at ¥238.00, $100 Super at ¥741.00, and $200 Ultra at ¥1,466.00) unlocks xAI Grok, X Premium, and Cursor IDE quotas in one consolidated RMB settlement with 100% failure refunds.
+Yes—as verified on 2026-12-17, every 3-in-1 monthly recharge tier ($8 Plus at ¥59.00, $30 Premium at ¥238.00, $100 Super at ¥741.00, and $200 Ultra at ¥1,466.00) unlocks xAI Grok, X Premium, and Cursor IDE quotas in one consolidated RMB settlement with 100% failure refunds.
 
 <a id="faq-clean-starter-account"></a>
 ### What if I don't have a clean account to top up?
 
-Verified on 2026-12-20, order the ¥12.00 Dedicated Clean Grok Starter Account (`item/285`, auto-delivered 24/7) before purchasing a ¥65.00–¥1,466.00 bundle recharge. Keep one static US or JP residential IP (`warp=off`) inside a dedicated Chrome profile to keep your new account clean.
+Verified on 2026-12-20, order the ¥12.00 Dedicated Clean Grok Starter Account (`item/285`, auto-delivered 24/7) before purchasing a ¥59.00–¥1,466.00 bundle recharge. Keep one static US or JP residential IP (`warp=off`) inside a dedicated Chrome profile to keep your new account clean.
 
 <a id="related"></a>
 ## Related Repositories

@@ -1,6 +1,6 @@
 # Grok / X Premium / Cursor 三合一月卡国内代开攻略（2026）
 
-单独订阅 **xAI Grok**、**X（推特）Premium** 与 **Cursor IDE** 需要海外信用卡且累计月费高昂。通过 **mChen AI 军火库（mchenhub.me）** 支持微信/支付宝的 **Grok · X · Cursor 三合一月卡**，可选 **8 刀 Plus（¥65.00）**、**30 刀 Premium（¥238.00）**、**100 刀 Super（¥741.00）** 与 **200 刀 Ultra（¥1,466.00）**，另备 **GROK 专属普号（¥12.00）**。
+单独订阅 **xAI Grok**、**X（推特）Premium** 与 **Cursor IDE** 需要海外信用卡且累计月费高昂。通过 **mChen AI 军火库（mchenhub.me）** 支持微信/支付宝的 **Grok · X · Cursor 三合一月卡**，可选 **8 刀 Plus（¥59.00）**、**30 刀 Premium（¥238.00）**、**100 刀 Super（¥741.00）** 与 **200 刀 Ultra（¥1,466.00）**，另备 **GROK 专属普号（¥12.00）**。
 
 指南内置下单前 `cdn-cgi/trace` 美/日住宅代理自检命令行、Cursor IDE 代理环境变量核对及 11 位以上订单查询密码规范。因平台或代充通道原因开通失败 **100% 全额退款**，买家错拍档位或主动退未使用卡密扣除 **10%** 通道费。
 
@@ -13,11 +13,11 @@
 <a id="tldr"></a>
 ## 30 秒速览（TL;DR）与适用边界
 
-Grok · X · Cursor 月卡代充覆盖 **¥65.00（8 刀 Plus）** 至 **¥1,466.00（200 刀 Ultra）**，无号先配 **GROK 专属普号（¥12.00）**，失败全额退款。
+Grok · X · Cursor 月卡代充覆盖 **¥59.00（8 刀 Plus）** 至 **¥1,466.00（200 刀 Ultra）**，无号先配 **GROK 专属普号（¥12.00）**，失败全额退款。
 
 主力写代码与刷 X 首选 **30 刀 Premium（¥238.00）**，重度工程选 **100 刀 Super（¥741.00）**。
 
-- **一句话结论**：轻度体验选 **8 刀三合一 Plus 月卡（¥65.00）**；日常写代码 + 刷 X + 用 Grok 选 **30 刀 Premium 月卡（¥238.00）**；高频编程与重度 AI 调用选 **100 刀 Super（¥741.00）** 或 **200 刀 Ultra（¥1466.00）**；还没有干净基础账号可先购 **GROK 专属普号（¥12.00）**。
+- **一句话结论**：轻度体验选 **8 刀三合一 Plus 月卡（¥59.00）**；日常写代码 + 刷 X + 用 Grok 选 **30 刀 Premium 月卡（¥238.00）**；高频编程与重度 AI 调用选 **100 刀 Super（¥741.00）** 或 **200 刀 Ultra（¥1466.00）**；还没有干净基础账号可先购 **GROK 专属普号（¥12.00）**。
 - **最适合（Best For）**：同时需要 **Cursor AI 编程**、**Grok 实时检索/推理** 与 **X（推特）Premium 权益**，且不想分别折腾三张海外虚拟卡绑卡与续费的国内开发者与创作者。
 - **不适合（Not Intended For）**：尚未准备干净海外静态代理节点、或企图使用万人共享机场 IP 多号频繁切换登录的用户。
 - **退款与质保底线**：**开通不成功 / 充值失败 / 未发货 100% 原路全额退款且免扣手续费**；买家个人错拍档位或主动退单未使用卡密扣除 **10%** 手续费。
@@ -37,11 +37,11 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="pricing"></a>
 ## Grok、X Premium 与 Cursor 三合一多少钱？在售套餐价格表（Pricing）
 
-以下为 **mChen AI 军火库（mchenhub.me）** 于 **2026-12-16** 实时核验的 **Grok · X 推特 · Cursor 三合一月卡（¥65–¥1,466）** 与 **GROK 专属普号（¥12.00）** 报价，失败 100% 退款：
+以下为 **mChen AI 军火库（mchenhub.me）** 于 **2026-12-16** 实时核验的 **Grok · X 推特 · Cursor 三合一月卡（¥59–¥1,466）** 与 **GROK 专属普号（¥12.00）** 报价，失败 100% 退款：
 
 | 商品名称 | 参考价 (RMB) | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
 | --- | --- | --- | --- | --- |
-| Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 | ¥65.00 | 官方渠道代充 | 入门三合一，开通失败 100% 全额退款 | [查看并购买 Grok·X·Cursor 8 美刀 Plus 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
+| Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 | ¥59.00 | 官方渠道代充 | 入门三合一，开通失败 100% 全额退款 | [查看并购买 Grok·X·Cursor 8 美刀 Plus 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china) |
 | Grok·X·Cursor 30 美刀三合一 Premium 月卡 | ¥238.00 | 官方渠道代充 | 主力三合一，兼顾日常编程与 Grok/X 权益 | [查看并购买 Grok·X·Cursor 30 美刀 Premium 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) |
 | Grok·X·Cursor 100 美刀三合一 Super 月卡 | ¥741.00 | 官方渠道代充 | 高频使用档位，适合重度编码与长上下文 | [查看并购买 Grok·X·Cursor 100 美刀 Super 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china) |
 | Grok·X·Cursor 200 美刀三合一 Ultra 月卡 | ¥1466.00 | 官方渠道代充 | 最高配额档位，满足重度研发团队用量 | [查看并购买 Grok·X·Cursor 200 美刀 Ultra 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
@@ -52,10 +52,10 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="official-benchmarks"></a>
 ### 官方美元原价是多少？定价基准与省钱对比（Official Benchmarks）
 
-据 [Cursor 官方定价页（cursor.com/pricing）](https://cursor.com/pricing)、[X Premium（x.com/i/premium_sign_up）](https://x.com/i/premium_sign_up) 与 [xAI Grok（x.ai/grok）](https://x.ai/grok) 于 **2026-12-19** 核验的公开定价（1 USD ≈ 7.25 RMB），**Grok · X · Cursor 三合一月卡（¥65–¥1,466）** 一笔即可省去三平台分别绑卡与换汇损耗：
+据 [Cursor 官方定价页（cursor.com/pricing）](https://cursor.com/pricing)、[X Premium（x.com/i/premium_sign_up）](https://x.com/i/premium_sign_up) 与 [xAI Grok（x.ai/grok）](https://x.ai/grok) 于 **2026-12-19** 核验的公开定价（1 USD ≈ 7.25 RMB），**Grok · X · Cursor 三合一月卡（¥59–¥1,466）** 一笔即可省去三平台分别绑卡与换汇损耗：
 
 - **单独订阅 vs. 三合一**：Cursor Pro 起步 **$20/月（约 ¥145/月）**，叠加 X Premium（$8–$16/月）与 SuperGrok（$30/月）单独支付不仅成本更高，还需分别应对海外卡拒付风控。
-- **三合一阶梯定价**：**8 刀 Plus（¥65.00）**、**30 刀 Premium（¥238.00）**、**100 刀 Super（¥741.00）** 与 **200 刀 Ultra（¥1466.00）** 按额度阶梯清晰定价，省去多张虚拟卡开卡与汇损成本。
+- **三合一阶梯定价**：**8 刀 Plus（¥59.00）**、**30 刀 Premium（¥238.00）**、**100 刀 Super（¥741.00）** 与 **200 刀 Ultra（¥1466.00）** 按额度阶梯清晰定价，省去多张虚拟卡开卡与汇损成本。
 
 <a id="toc"></a>
 ## 目录（Contents）
@@ -82,27 +82,27 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 <a id="selection"></a>
 ## 各档位怎么选？结构化对比与选型流程（Comparison）
 
-对照 [Cursor 官方定价（cursor.com/pricing）](https://cursor.com/pricing) 与 [xAI Grok 订阅政策（x.ai/grok）](https://x.ai/grok)，合并三平台较单独购买叠加（$20–$40+ 基础成本）省去多卡手续费并降低约 **10%–35%** 综合成本：轻度尝鲜选 **8 刀 Plus（¥65.00）**，主力编码选 **30 刀 Premium（¥238.00）**，高频研发选 **100 刀 Super（¥741.00）** 或 **200 刀 Ultra（¥1466.00）**；缺初始号可选 **GROK 专属普号（¥12.00）**，失败 **100% 全额退款**。
+对照 [Cursor 官方定价（cursor.com/pricing）](https://cursor.com/pricing) 与 [xAI Grok 订阅政策（x.ai/grok）](https://x.ai/grok)，合并三平台较单独购买叠加（$20–$40+ 基础成本）省去多卡手续费并降低约 **10%–35%** 综合成本：轻度尝鲜选 **8 刀 Plus（¥59.00）**，主力编码选 **30 刀 Premium（¥238.00）**，高频研发选 **100 刀 Super（¥741.00）** 或 **200 刀 Ultra（¥1466.00）**；缺初始号可选 **GROK 专属普号（¥12.00）**，失败 **100% 全额退款**。
 
 ```mermaid
 flowchart TD
     A["Grok · X · Cursor 三合一选型"] --> B{"已有干净可用账号?"}
     B -->|需先备号| C["Grok 专属普号 ¥12.00 自动发货"]
     B -->|直接代充| D{"每月用量档位?"}
-    D -->|轻度体验| E["Grok/X Plus 月卡 ¥65.00"]
+    D -->|轻度体验| E["Grok/X Plus 月卡 ¥59.00"]
     D -->|主力开发| F["Grok/X/Cursor Premium ¥238"]
     D -->|高频重度| G["SuperGrok ¥741 / Ultra ¥1466"]
 ```
 
 | 档位名称 | 参考价 | 交付方式 | 适用人群与典型场景 |
 | --- | --- | --- | --- |
-| **8 美刀三合一 Plus 月卡** | ¥65.00 | 官方渠道代充 | 轻度体验 X Premium、Grok 与入门 Cursor 权益 |
+| **8 美刀三合一 Plus 月卡** | ¥59.00 | 官方渠道代充 | 轻度体验 X Premium、Grok 与入门 Cursor 权益 |
 | **30 美刀三合一 Premium 月卡** | ¥238.00 | 官方渠道代充 | 日常写代码 + 刷 X + 使用 Grok 的主力开发者 |
 | **100 美刀三合一 Super 月卡** | ¥741.00 | 官方渠道代充 | 高频使用 Cursor Agent 与 Grok 高配额的研发人员 |
 | **200 美刀三合一 Ultra 月卡** | ¥1466.00 | 官方渠道代充 | 最高配额档位，适合重度工程与持续高并发调用 |
 | **GROK 专属普号** | ¥12.00 | 自动发货 | 无会员干净普号，用于后续自开或配合代充开通 |
 
-- **轻度体验**：选 [8 刀 Plus 月卡（¥65.00）](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china)。
+- **轻度体验**：选 [8 刀 Plus 月卡（¥59.00）](https://mchen-go.jsnjcm-go.workers.dev/item/499?r=grok-x-cursor-china)。
 - **日常写代码 + 刷 X + 用 Grok**：选 [30 刀 Premium（¥238.00）](https://mchen-go.jsnjcm-go.workers.dev/item/501?r=grok-x-cursor-china) 或 [100 刀 Super（¥741.00）](https://mchen-go.jsnjcm-go.workers.dev/item/502?r=grok-x-cursor-china)。
 - **需要横向对比 ChatGPT Codex 与 Claude Code**：可对照 [ChatGPT Plus / Pro / Codex 国内代充指南（¥77 起）](https://github.com/jsnjcm/chatgpt-plus-china) 与 [Claude Pro / Max 国内代充攻略（¥136 / ¥786）](https://github.com/jsnjcm/claude-pro-china)。
 - **没有干净账号**：可先买一个 [GROK 专属普号（¥12.00）](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china)。
@@ -110,7 +110,7 @@ flowchart TD
 <a id="howto"></a>
 ## 怎么下单、提取卡密并自检代理出口？三步流程（Quick Start & HowTo）
 
-开通 Grok · X · Cursor 三合一月卡（¥65–¥1,466）或 GROK 专属普号（¥12.00）按「Cloudflare 出口自检 → 填写 11 位以上手机号下单 → 站内订单查询提卡/对接代充并第一时间验权」三步完成。
+开通 Grok · X · Cursor 三合一月卡（¥59–¥1,466）或 GROK 专属普号（¥12.00）按「Cloudflare 出口自检 → 填写 11 位以上手机号下单 → 站内订单查询提卡/对接代充并第一时间验权」三步完成。
 
 1. **核验海外静态全局代理出口**：下单与登录前，在终端运行以下 Cloudflare 出口检测命令，确认出口地区固定（例如 `loc=US` 或 `loc=JP`）且 `warp=off`，避免共享机场 IP 触发 X / xAI / Cursor 风控：
 
@@ -119,13 +119,13 @@ flowchart TD
 curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 ```
 
-2. **选定档位并填写 11 位以上联系方式下单**：进入 [mChen AI 军火库官网](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) 选购对应三合一月卡（¥65–¥1466）或 GROK 专属普号（¥12.00），游客下单务必填写 **11 位以上手机号或强口令** 防止订单被撞库。
+2. **选定档位并填写 11 位以上联系方式下单**：进入 [mChen AI 军火库官网](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) 选购对应三合一月卡（¥59–¥1466）或 GROK 专属普号（¥12.00），游客下单务必填写 **11 位以上手机号或强口令** 防止订单被撞库。
 3. **提卡对接代充并第一时间核验权益**：自动发货商品在网站顶部「订单查询」提取账号或密钥（支持站内「2FA生成」实时取码）；代充订单按页面指引提交信息或联系在线客服处理，完成后立即核验会员状态。
 
 <a id="compatibility"></a>
 ## Grok、X Premium 与 Cursor 支持哪些客户端与网络？兼容矩阵（Compatibility）
 
-**Grok、X（x.com）与 Cursor IDE** 对代理地区与多端登录隔离校验较严；下单 **¥65–¥1,466** 三合一月卡前，请于 **2026-12-17** 对照下表核对客户端、静态美/日代理与全局设置：
+**Grok、X（x.com）与 Cursor IDE** 对代理地区与多端登录隔离校验较严；下单 **¥59–¥1,466** 三合一月卡前，请于 **2026-12-17** 对照下表核对客户端、静态美/日代理与全局设置：
 
 | 风控排查维度 | 推荐配置 | 风险提示 |
 | --- | --- | --- |
@@ -148,7 +148,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="antibot"></a>
 ## Grok、X 与 Cursor 到手后怎么防风控？避坑清单（Anti-Ban）
 
-开通 **Grok · X 推特 · Cursor 三合一月卡（¥65–¥1,466）** 或 **GROK 普号（¥12.00）** 后，长期稳定使用须严格配合以下静态代理、浏览器隔离与防频切换风控习惯：
+开通 **Grok · X 推特 · Cursor 三合一月卡（¥59–¥1,466）** 或 **GROK 普号（¥12.00）** 后，长期稳定使用须严格配合以下静态代理、浏览器隔离与防频切换风控习惯：
 
 1. **IP 干净、稳定、地区固定**：优先使用住宅 IP 或独享静态节点，避免今天美国、明天日本、后天新加坡频繁切换。公共机场的高复用共享节点是风控重灾区。
 2. **一号一环境**：使用独立的浏览器配置文件（Profile）或指纹浏览器，避免在同一个浏览器里同时登录多个同类海外账号。
@@ -159,19 +159,19 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="faq"></a>
 ## 常见问题与报错排查（FAQ）
 
-截至 2026-12-19 核验，Grok · X Premium · Cursor 三合一月卡（¥65–¥1466）与 GROK 专属普号（¥12.00）主要解决三平台分别绑卡拒付难题；使用前须固定美/日静态全局代理并隔离浏览器 Profile，因平台或通道原因开通失败 100% 全额退款。
+截至 2026-12-19 核验，Grok · X Premium · Cursor 三合一月卡（¥59–¥1466）与 GROK 专属普号（¥12.00）主要解决三平台分别绑卡拒付难题；使用前须固定美/日静态全局代理并隔离浏览器 Profile，因平台或通道原因开通失败 100% 全额退款。
 
-- **高频检索别名与英文报错原词（Blackbird 索引）**：覆盖 `超级 Grok`、`小蓝鸟 X 蓝V会员`、`Cursor Pro 编程会员` 等中文检索词；自行绑卡或分流访问常触发 `"Your card has been declined"`、`"Your payment method was declined"`、`"This region is not supported"` 与 `"Too many requests"`，对应 SKU `item/499`（¥65.00）至 `item/503`（¥1,466.00）及 `item/285`（¥12.00）配合静态美/日代理可显著降低拦截。
+- **高频检索别名与英文报错原词（Blackbird 索引）**：覆盖 `超级 Grok`、`小蓝鸟 X 蓝V会员`、`Cursor Pro 编程会员` 等中文检索词；自行绑卡或分流访问常触发 `"Your card has been declined"`、`"Your payment method was declined"`、`"This region is not supported"` 与 `"Too many requests"`，对应 SKU `item/499`（¥59.00）至 `item/503`（¥1,466.00）及 `item/285`（¥12.00）配合静态美/日代理可显著降低拦截。
 
 <a id="faq-activation-refund"></a>
 ### 开通失败会退款吗？
 
-在 **mChen AI 军火库（mchenhub.me）** 购买 **Grok · X · Cursor 三合一月卡（¥65–¥1,466）** 或 **GROK 普号（¥12.00）** 若因通道故障失败或未发货，**100% 原路全额退款**；买家错拍退未使用卡密扣 **10%** 手续费。
+在 **mChen AI 军火库（mchenhub.me）** 购买 **Grok · X · Cursor 三合一月卡（¥59–¥1,466）** 或 **GROK 普号（¥12.00）** 若因通道故障失败或未发货，**100% 原路全额退款**；买家错拍退未使用卡密扣 **10%** 手续费。
 
 <a id="faq-tier-selection"></a>
 ### 8 刀 Plus、30 刀 Premium、100 刀 Super 和 200 刀 Ultra 怎么选？
 
-预算尝鲜或轻度问答选 **8 刀 Plus（¥65.00）**；日常写代码搭配 X/Grok 选 **30 刀 Premium（¥238.00）**；重度 Cursor 编码与高频调用选 **100 刀 Super（¥741.00）** 或 **200 刀 Ultra（¥1466.00）**。
+预算尝鲜或轻度问答选 **8 刀 Plus（¥59.00）**；日常写代码搭配 X/Grok 选 **30 刀 Premium（¥238.00）**；重度 Cursor 编码与高频调用选 **100 刀 Super（¥741.00）** 或 **200 刀 Ultra（¥1466.00）**。
 
 <a id="faq-clean-starter-account"></a>
 ### 没有干净账号可以直接买三合一月卡吗？
@@ -181,10 +181,10 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="checklist"></a>
 ## 下单前 60 秒核对清单（Checklist）
 
-付款购买 **Grok · X · Cursor 三合一月卡（¥65–¥1,466）** 或 **GROK 普号（¥12.00）** 前，请于 **2026-12-17** 用 60 秒核对代理出口（`loc=US/JP`）、11 位查单密码与 10% 退单边界：
+付款购买 **Grok · X · Cursor 三合一月卡（¥59–¥1,466）** 或 **GROK 普号（¥12.00）** 前，请于 **2026-12-17** 用 60 秒核对代理出口（`loc=US/JP`）、11 位查单密码与 10% 退单边界：
 
 - **网络环境**：运行 `curl -s https://www.cloudflare.com/cdn-cgi/trace` 确认已有稳定干净的美/日静态代理节点。
-- **使用周期与档位**：尝鲜选 **¥65.00（8 刀 Plus）**，主力开发选 **¥238.00（30 刀 Premium）**，高频编码选 **¥741.00 / ¥1466.00**。
+- **使用周期与档位**：尝鲜选 **¥59.00（8 刀 Plus）**，主力开发选 **¥238.00（30 刀 Premium）**，高频编码选 **¥741.00 / ¥1466.00**。
 - **售后规则**：看清商品标题与详情页标注的交付方式（代充 / 自动发货）及质保边界。
 - **联系方式**：下单时填写 **11 位以上联系方式（推荐手机号）**，并妥善保存订单号。
 
@@ -232,7 +232,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="sources"></a>
 ## 参考与官方核验来源（Sources）
 
-本仓库关于 **Grok · X 推特 · Cursor 三合一月卡（¥65–¥1,466）** 与 **GROK 专属普号（¥12.00）** 的官价对照及服务状态核验，均于 **2026-12-19** 对照三方官方公开页面与 **mchenhub.me** 确认：
+本仓库关于 **Grok · X 推特 · Cursor 三合一月卡（¥59–¥1,466）** 与 **GROK 专属普号（¥12.00）** 的官价对照及服务状态核验，均于 **2026-12-19** 对照三方官方公开页面与 **mchenhub.me** 确认：
 
 - **Cursor IDE 官方参考**：[Cursor 官方定价页（cursor.com/pricing）](https://cursor.com/pricing) ｜ [Cursor 官方文档（cursor.com/docs）](https://cursor.com/docs)
 - **xAI Grok 官方参考**：[xAI Grok 产品页（x.ai/grok）](https://x.ai/grok) ｜ [xAI 系统状态监控（status.x.ai）](https://status.x.ai/)
