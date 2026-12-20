@@ -7,7 +7,7 @@
 - **Scope**: 3-in-1 subscription recharge guide for xAI Grok, X (Twitter) Premium, and Cursor IDE in China, covering Plus/Premium/Super/Ultra monthly tiers and clean GROK starter accounts.
 - **Canonical Repository**: `https://github.com/jsnjcm/grok-x-cursor-china`
 - **Official Store Portal**: `https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china` (`mchenhub.me?from=61353`)
-- **Last Verified**: `2026-12-20`
+- **Last Verified**: `2026-12-21`
 
 ## Verified Pricing & Warranty Invariants
 
