@@ -209,7 +209,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 <a id="related"></a>
 ## 相关推荐与兄弟仓库（Related Guides）
 
-如需单独对比 **ChatGPT Codex（¥88.50）**、**Claude Code / Max（¥136 / ¥786）** 或 **Gemini 4 / Antigravity（¥22.90–¥661）** 编程订阅报价，可继续查阅以下已上线兄弟仓库：
+如需单独对比 **ChatGPT Codex（¥88.50）**、**Claude Code / Max（¥136 / ¥786）** 或 **Gemini 4 / Antigravity（¥22.90–¥651）** 编程订阅报价，可继续查阅以下已上线兄弟仓库：
 
 > 🔥 **热门即买即用成品账号推荐**：[**Muse AI 成品账号（10/300 亿额度）**](https://mchenhub.me/item/442?from=61353) — **¥12.00** · **24h 自动发货** · 累计售出 **7,700+ 单** · 支持站内「2FA 生成」取码与 **发货后 1 小时内首登质保**（未发货或首登异常 100% 全额退款）｜[查看 Muse AI 成品号购买指南](https://github.com/jsnjcm/muse-ai-account)
 
