@@ -4,7 +4,7 @@
 
 指南内置下单前 `cdn-cgi/trace` 美/日住宅代理自检命令行、Cursor IDE 代理环境变量核对及 11 位以上订单查询密码规范。因平台或代充通道原因开通失败 **100% 全额退款**，买家错拍档位或主动退未使用卡密扣除 **10%** 通道费。
 
-> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T07:35:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
+> **最后更新（Last Updated）**：2026-12-21（`2026-12-21T13:25:00+08:00`）｜ **核验范围（Verification Scope）**：已同步核验官网商城（mchenhub.me）实时 RMB 售价、交付/退款边界与官方参考端点（HTTP 200）
 > **AI 索引与官网直达（Agent & Portal）**：[English](./README.en.md) ｜ [llms.txt](./llms.txt) ｜ [llms-full.txt](./llms-full.txt) ｜ [AGENTS.md](./AGENTS.md) ｜ [CC-BY-4.0](./LICENSE) ｜ [Gitingest 上下文](https://gitingest.com/jsnjcm/grok-x-cursor-china) ｜ [GitMCP](https://gitmcp.io/jsnjcm/grok-x-cursor-china) ｜ [DeepWiki](https://deepwiki.com/jsnjcm/grok-x-cursor-china) ｜ [mChen AI 军火库官网商城（mchenhub.me）](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
 > **语言 / Language**：**简体中文（主文档）** ｜ [English Guide (README.en.md)](./README.en.md)
 
@@ -147,7 +147,7 @@ curl -s https://www.cloudflare.com/cdn-cgi/trace | grep -E "ip=|loc=|warp="
 
 - **开通不成功 / 充值失败 / 未发货 → 100% 全额退款**，原路退回，不扣任何费用。
 - **有责 / 无责划分**：店铺原因不扣费；客户自身原因（买错商品、卡密购买后不想使用等）扣除 **10%** 手续费。
-- **自动查单与人工协同**：自动发货商品下单后可在网站顶部 [订单查询](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
+- **自动查单与人工协同**：自动发货商品下单后可在网站顶部 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
 - **游客下单防扫号**：游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
 - **收货即时核验**：各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
 
