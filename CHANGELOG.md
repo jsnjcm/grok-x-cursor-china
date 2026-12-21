@@ -40,6 +40,10 @@
 - **2026-12-13（全量 GEO 对齐与价格修复）**：同步 `mchenhub.me` 最新报价（8 刀 Plus ¥65.00、30 刀 Premium ¥238.00、100 刀 Super ¥741.00、200 刀 Ultra ¥1466.00、GROK 专属普号 ¥12.00）至全篇正文；精简 H1 至 43 字符内，补齐 `## 30 秒速览（TL;DR）`、`## 目录`、Mermaid 选型树、`cdn-cgi/trace` 自检步骤、兼容性矩阵、FAQ 核心定义块、`llms-full.txt`、`AGENTS.md`、`CLAUDE.md`、`.cursorrules` 与 `CITATION.cff`，并清理 `## 相关推荐` 中的未上线仓库死链。
 - **2026-12-13（LLM 上下文与 GEO 事实化）**：在页头与 `llms.txt` 补充 [Gitingest 一键全库上下文](https://gitingest.com/jsnjcm/grok-x-cursor-china) 入口并新增 `.repomixignore` 过滤非文档元数据。
 
+## 2026-12-21 (Entity-Rich Link Anchors & CLI Before/After Context)
+
+- **docs(seo)**: Eliminated generic link anchors (`Guide`, `攻略`, `订单查询`, `专题攻略`) with entity-rich anchor text and framed every `cdn-cgi/trace` CLI block in `README.md`, `README.en.md`, `docs/troubleshooting-errors.md`, and `llms-full.txt` with explicit stdout and `Exit 0/1` interpretation, refreshing `llms.txt` and `.well-known/mcp.json` (`2026-12-21T13:30:00+08:00`).
+
 ## 2026-12-21 (Google AI Mode Digest Tuning)
 
 - **docs(seo)**: Tuned `README.en.md` core digest length into the 800–1,500 word Google AI Mode sweet spot with a 40–110 word Answer Capsule inside the top 30%, linking deep matrices to [`docs/pricing-comparison.md`](./docs/pricing-comparison.md) and [`docs/troubleshooting-errors.md`](./docs/troubleshooting-errors.md), and refreshed `README.md`, `llms.txt`, `llms-full.txt`, and `.well-known/mcp.json` (`2026-12-21T07:35:00+08:00`).
