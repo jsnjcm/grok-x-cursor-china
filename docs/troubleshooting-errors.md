@@ -1,12 +1,12 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`grok-x-cursor-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: 3-in-1 subscription recharge guide for xAI Grok, X (Twitter) Premium, and Cursor IDE in China, covering Plus/Premium/Super/Ultra monthly tiers and clean GROK starter accounts. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
 <a id="proxy-cli"></a>
-## Pre-Order Proxy Exit & WARP Diagnostic CLI (Exit 0/1)
+## How to Verify Proxy Exit & WARP Status Before Ordering? (Exit 0/1)
 
 Lock a clean static overseas residential IP (no CN/HK/MO/RU) with `warp=off` and an isolated browser profile.
 
@@ -23,7 +23,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
 <a id="zh-faq"></a>
-## 常见问题与报错排查（FAQ）
+## 常见报错怎么排查？常见问题与售后解答（FAQ）
 
 截至 2026-12-19 核验，Grok · X Premium · Cursor 三合一月卡（¥59–¥1466）与 GROK 专属普号（¥12.00）主要解决三平台分别绑卡拒付难题；使用前须固定美/日静态全局代理并隔离浏览器 Profile，因平台或通道原因开通失败 100% 全额退款。
 
@@ -79,7 +79,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 - **收货即时核验**：各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
 
 <a id="en-faq"></a>
-## Frequently Asked Questions (FAQ)
+## What Are the Most Frequently Asked Troubleshooting Questions? (FAQ)
 
 Verified on 2026-12-20, these answers confirm how the ¥59.00–¥1,466.00 3-in-1 monthly plans unlock Grok, X Premium, and Cursor IDE simultaneously, and explain how to start safely with a ¥12.00 Dedicated Clean Grok Starter Account (`item/285`) when you lack a clean base account.
 

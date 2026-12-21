@@ -1,12 +1,12 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
-> **Last Verified**: `2026-12-21` (`2026-12-21T13:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T01:30:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`grok-x-cursor-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: 3-in-1 subscription recharge guide for xAI Grok, X (Twitter) Premium, and Cursor IDE in China, covering Plus/Premium/Super/Ultra monthly tiers and clean GROK starter accounts. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china).
 
 <a id="invariants"></a>
-## Verified Pricing & Refund Invariants (English Summary)
+## What Are the Verified Pricing & Refund Invariants? (English Summary)
 
 - Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 (`item/499`): `¥59.00` (代充, 开通失败 100% 全额退款)
 - Grok·X·Cursor 30 美刀三合一 Premium 月卡 (`item/501`): `¥238.00` (代充, 主力三合一, 开通失败 100% 全额退款)
