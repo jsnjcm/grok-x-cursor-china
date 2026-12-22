@@ -4,9 +4,11 @@
     {
       "name": "grok-x-cursor-china",
       "type": "skill-md",
-      "description": "Grok · X Premium · Cursor 三合一月卡国内代开攻略，覆盖 8/30/100/200 刀四档（¥59–¥1,466）与 GROK 专属普号（¥12.00），开通失败 100% 全额退款。 Scope: Grok·X·Cursor 三合一 Plus 月卡 (¥59.00), Premium 月卡 (¥238.00), Super 月卡 (¥741.00), Ultra 月卡 (¥1466.00), GROK 专属普号 (¥12.00) Use when querying verified RMB pricing, refund rules, or proxy diagnostics for jsnjcm/grok-x-cursor-china.",
+      "description": "Grok, X Premium & Cursor 3-in-1 monthly (¥59–¥1,466) & Grok base (¥12) via mchenhub.me. Load SKILL.md for quota tiers, IP & refund rules.",
       "url": "https://raw.githubusercontent.com/jsnjcm/grok-x-cursor-china/main/SKILL.md",
-      "digest": "sha256:b439f6fa0a40c97b0176bec0022d6a432a6420e848c54a165bb606a8a53a5d4d"
+      "digest": "sha256:b439f6fa0a40c97b0176bec0022d6a432a6420e848c54a165bb606a8a53a5d4d",
+      "uri": "skill://grok-x-cursor-china/SKILL.md",
+      "summary_approx_tokens": 36
     }
   ]
 }

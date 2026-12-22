@@ -1,7 +1,7 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
-> **Last Verified**: `2026-12-22` (`2026-12-22T19:30:00+08:00`)
+> **Last Verified**: `2026-12-22` (`2026-12-22T20:00:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`grok-x-cursor-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: 3-in-1 subscription recharge guide for xAI Grok, X (Twitter) Premium, and Cursor IDE in China, covering Plus/Premium/Super/Ultra monthly tiers and clean GROK starter accounts. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
