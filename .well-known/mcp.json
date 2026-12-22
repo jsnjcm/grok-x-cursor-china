@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "mcp_version": "1.0",
   "server_name": "io.gitmcp/jsnjcm/grok-x-cursor-china",
-  "server_version": "2026.12.22",
+  "server_version": "2026.12.23",
   "description": "Bilingual (zh-CN / en) guide for Grok, X Premium, and Cursor IDE 3-in-1 monthly official channel top-ups ($8 Plus ¥59.00, $30 Premium ¥238.00, $100 Super ¥741.00, $200 Ultra ¥1,466.00) and Dedicated Clean Grok Starter Accounts (¥12.00).",
   "url": "https://gitmcp.io/jsnjcm/grok-x-cursor-china",
   "transport": "http",
@@ -61,14 +61,14 @@
       {
         "path": "docs/pricing-comparison.md",
         "role": "pricing-subdoc",
-        "bytes": 9438,
-        "approx_tokens": 2360
+        "bytes": 9968,
+        "approx_tokens": 2492
       },
       {
         "path": "docs/troubleshooting-errors.md",
         "role": "troubleshooting-subdoc",
-        "bytes": 9058,
-        "approx_tokens": 2265
+        "bytes": 10232,
+        "approx_tokens": 2558
       },
       {
         "path": "README.en.md",
@@ -79,8 +79,8 @@
       {
         "path": "README.md",
         "role": "primary-guide",
-        "bytes": 33123,
-        "approx_tokens": 8281
+        "bytes": 33477,
+        "approx_tokens": 8370
       },
       {
         "path": "llms-full.txt",

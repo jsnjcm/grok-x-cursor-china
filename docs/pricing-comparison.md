@@ -1,13 +1,14 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
-> **Last Verified**: `2026-12-22` (`2026-12-22T20:00:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T02:00:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`grok-x-cursor-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: 3-in-1 subscription recharge guide for xAI Grok, X (Twitter) Premium, and Cursor IDE in China, covering Plus/Premium/Super/Ultra monthly tiers and clean GROK starter accounts. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china).
 
 <a id="invariants"></a>
 ## What Are the Verified Pricing & Refund Invariants? (English Summary)
 
+> **Entity & Context**: `grok-x-cursor-china` · 3-in-1 ¥59–¥1,466 / GROK Starter ¥12.00
 - Grok·X 推特·Cursor 8 美刀三合一 Plus 月卡 (`item/499`): `¥59.00` (代充, 开通失败 100% 全额退款)
 - Grok·X·Cursor 30 美刀三合一 Premium 月卡 (`item/501`): `¥238.00` (代充, 主力三合一, 开通失败 100% 全额退款)
 - Grok·X·Cursor 100 美刀三合一 Super 月卡 (`item/502`): `¥741.00` (代充, 高频使用, 开通失败 100% 全额退款)
@@ -19,6 +20,7 @@
 <a id="zh-pricing"></a>
 ## Grok、X Premium 与 Cursor 三合一多少钱？在售套餐价格表（Pricing）
 
+> **所属实体与定价锚点**：`grok-x-cursor-china` · 三合一月卡 ¥59–¥1,466 / GROK 普号 ¥12.00
 以下为 **mChen AI 军火库（mchenhub.me）** 于 **2026-12-16** 实时核验的 **Grok · X 推特 · Cursor 三合一月卡（¥59–¥1,466）** 与 **GROK 专属普号（¥12.00）** 报价，失败 100% 退款：
 
 | 商品名称 | 参考价 (RMB) | 交付方式 | 核心特点 / 售后说明 | 下单入口 |
@@ -34,6 +36,7 @@
 <a id="zh-official-benchmarks"></a>
 ## 官方美元原价是多少？定价基准与省钱对比（Official Benchmarks）
 
+> **所属实体与定价锚点**：`grok-x-cursor-china` · 三合一月卡 ¥59–¥1,466 / GROK 普号 ¥12.00
 据 [Cursor 官方定价页（cursor.com/pricing）](https://cursor.com/pricing)、[X Premium（x.com/i/premium_sign_up）](https://x.com/i/premium_sign_up) 与 [xAI Grok（x.ai/grok）](https://x.ai/grok) 于 **2026-12-19** 核验的公开定价（1 USD ≈ 7.25 RMB），**Grok · X · Cursor 三合一月卡（¥59–¥1,466）** 一笔即可省去三平台分别绑卡与换汇损耗：
 
 - **单独订阅 vs. 三合一**：Cursor Pro 起步 **$20/月（约 ¥145/月）**，叠加 X Premium（$8–$16/月）与 SuperGrok（$30/月）单独支付不仅成本更高，还需分别应对海外卡拒付风控。
@@ -42,6 +45,7 @@
 <a id="zh-comparison"></a>
 ## 各档位怎么选？结构化对比与选型流程（Comparison）
 
+> **所属实体与定价锚点**：`grok-x-cursor-china` · 三合一月卡 ¥59–¥1,466 / GROK 普号 ¥12.00
 对照 [Cursor 定价](https://cursor.com/pricing) 与 [xAI Grok 政策](https://x.ai/grok)，合并套餐较单买叠加省约 **10%–35%**：尝鲜选 **8 刀 Plus（¥59.00）**，主力编码选 **30 刀 Premium（¥238.00）**，高频选 **100/200 刀（¥741.00/¥1466.00）**。
 
 缺初始号可选 **GROK 专属普号（¥12.00）**，开通失败 **100% 全额退款**。
@@ -72,6 +76,7 @@ flowchart TD
 <a id="en-pricing"></a>
 ## How Much Does the Grok, X Premium & Cursor 3-in-1 Plan Cost?
 
+> **Entity & Context**: `grok-x-cursor-china` · 3-in-1 ¥59–¥1,466 / GROK Starter ¥12.00
 All five Grok, X Premium, and Cursor 3-in-1 SKUs below reflect live mchenhub.me Alipay and WeChat RMB pricing verified on 2026-12-17, spanning ¥12.00 clean starter accounts and ¥59.00–¥1,466.00 monthly bundles. Platform activation failures earn 100% full refunds; buyer errors deduct 10%.
 
 | Product / Tier | Reference Price | Delivery | Highlights & Warranty | Order Link |
