@@ -1,7 +1,7 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026) — RMB Pricing & USD Comparison
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Error Troubleshooting (troubleshooting-errors.md)](./troubleshooting-errors.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/pricing-comparison.md`** is the verified RMB pricing, official USD benchmark, and delivery-mode comparison sub-document for **`grok-x-cursor-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: 3-in-1 subscription recharge guide for xAI Grok, X (Twitter) Premium, and Cursor IDE in China, covering Plus/Premium/Super/Ultra monthly tiers and clean GROK starter accounts. Check real-time stock and Alipay/WeChat checkout via the [Official Store Portal](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china).
 
@@ -14,7 +14,9 @@
 - Grok·X·Cursor 100 美刀三合一 Super 月卡 (`item/502`): `¥741.00` (代充, 高频使用, 开通失败 100% 全额退款)
 - Grok·X·Cursor 200 美刀三合一 Ultra 月卡 (`item/503`): `¥1466.00` (代充, 最高配额, 开通失败 100% 全额退款)
 - GROK 专属普号 (`item/285`): `¥12.00` (自动发货, 无会员普号)
-- **Refund Policy**: 100% full refund if activation or delivery fails due to store/channel issues; 10% fee for buyer-error refunds.
+
+> [!IMPORTANT]
+> **Refund Policy**: 100% full refund if activation or delivery fails due to store/channel issues; 10% fee for buyer-error refunds.
 - **Order Lookup**: Guest orders must use an 11+ character contact/phone number to prevent scraping.
 
 <a id="zh-pricing"></a>
@@ -31,6 +33,7 @@
 | Grok·X·Cursor 200 美刀三合一 Ultra 月卡 | ¥1466.00 | 官方渠道代充 | 最高配额档位，满足重度研发团队用量 | [查看并购买 Grok·X·Cursor 200 美刀 Ultra 月卡](https://mchen-go.jsnjcm-go.workers.dev/item/503?r=grok-x-cursor-china) |
 | GROK 专属普号 | ¥12.00 | 自动发货 | 干净无会员普号，适合用于开通会员 | [查看并购买 GROK 专属普号](https://mchen-go.jsnjcm-go.workers.dev/item/285?r=grok-x-cursor-china) |
 
+> [!NOTE]
 > 以上价格与库存以 [mChen AI 军火库官网实时库存与价格页](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) 实时显示为准。
 
 <a id="zh-official-benchmarks"></a>

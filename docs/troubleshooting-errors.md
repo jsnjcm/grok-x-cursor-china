@@ -1,7 +1,7 @@
 # Grok, X Premium & Cursor IDE 3-in-1 Subscription China Guide (2026) — Error Troubleshooting & Proxy Diagnostics
 
 > **Navigation**: [中文主指南 (README.md)](../README.md) ｜ [English Digest (README.en.md)](../README.en.md) ｜ [Pricing Comparison (pricing-comparison.md)](./pricing-comparison.md) ｜ [llms.txt](../llms.txt) ｜ [AGENTS.md](../AGENTS.md) ｜ [mChen AI Store (mchenhub.me)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
-> **Last Verified**: `2026-12-23` (`2026-12-23T07:30:00+08:00`)
+> **Last Verified**: `2026-12-23` (`2026-12-23T19:45:00+08:00`)
 
 **`docs/troubleshooting-errors.md`** is the error-code diagnostic, `cdn-cgi/trace` proxy-exit verification, and refund-boundary sub-document for **`grok-x-cursor-china`** maintained by **mChen AI Store (mchenhub.me)**. Scope: 3-in-1 subscription recharge guide for xAI Grok, X (Twitter) Premium, and Cursor IDE in China, covering Plus/Premium/Super/Ultra monthly tiers and clean GROK starter accounts. Activation or delivery failures caused by platform/channel issues receive a 100% full refund.
 
@@ -19,7 +19,8 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 # Exit codes (../examples/check-proxy-exit.sh | .ps1): 0 = clean residential exit & warp=off; 1 = blocked loc or WARP active
 ```
 
-**Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
+> [!WARNING]
+> **Output Interpretation**: `warp=off` with a supported non-restricted `loc` exits `0` (safe to proceed); `CN/HK/MO/RU` or `warp=on` exits `1` (switch static residential node and re-test).
 
 > **Runnable Scripts**: [examples/check-proxy-exit.sh](../examples/check-proxy-exit.sh) (macOS / Linux) ｜ [examples/check-proxy-exit.ps1](../examples/check-proxy-exit.ps1) (Windows PowerShell)
 
@@ -83,7 +84,9 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 - **开通不成功 / 充值失败 / 未发货 → 100% 全额退款**，原路退回，不扣任何费用。
 - **有责 / 无责划分**：店铺原因不扣费；客户自身原因（买错商品、卡密购买后不想使用等）扣除 **10%** 手续费。
 - **自动查单与人工协同**：自动发货商品下单后可在网站顶部 [mChen AI 军火库自助订单查询入口](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china) 查看卡密或账号信息；代充类商品按页面指引提交信息或联系在线客服处理。
-- **游客下单防扫号**：游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
+
+> [!TIP]
+> **游客下单防扫号**：游客下单请填写 **11 位以上联系方式（建议手机号）**，防止卡密被撞库扫走；建议注册账号后下单。
 - **收货即时核验**：各商品质保周期以商品标题及详情页说明为准，收到后请**第一时间登录验证**。
 
 <a id="en-faq"></a>
