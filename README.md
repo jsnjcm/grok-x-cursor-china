@@ -74,7 +74,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 
 - [30 秒速览（TL;DR）与适用边界](#tldr)
 - [Grok、X Premium 与 Cursor 三合一多少钱？在售套餐价格表（Pricing）](#pricing)
-- [各档位怎么选？结构化对比与选型流程（Comparison）](#selection)
+- [各档位怎么选？结构化对比与选型流程（Comparison）](#comparison)
 - [怎么下单、提取卡密并自检代理出口？三步流程（Quick Start & HowTo）](#howto)
 - [Grok、X Premium 与 Cursor 支持哪些客户端与网络？兼容矩阵（Compatibility）](#compatibility)
 - [开通不成功怎么退款？售后与退款说明（Refund & Warranty）](#refund)
@@ -92,7 +92,7 @@ HTTPS_PROXY=http://127.0.0.1:7890 curl -s https://www.cloudflare.com/cdn-cgi/tra
 [![mChen AI 军火库官方商城](https://img.shields.io/badge/mChen_AI_%E5%86%9B%E7%81%AB%E5%BA%93-%E5%AE%98%E6%96%B9%E5%95%86%E5%9F%8E-blue?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
 [![开通不成功 100% 全额退款保障](https://img.shields.io/badge/%E4%B8%8D%E6%88%90%E5%8A%9F-%E5%85%A8%E9%A2%9D%E9%80%80%E6%AC%BE-brightgreen?style=flat-square)](https://mchen-go.jsnjcm-go.workers.dev/?r=grok-x-cursor-china)
 
-<a id="selection"></a>
+<a id="comparison"></a>
 ## 各档位怎么选？结构化对比与选型流程（Comparison）
 
 对照 [Cursor 定价](https://cursor.com/pricing) 与 [xAI Grok 政策](https://x.ai/grok)，合并套餐较单买叠加省约 **10%–35%**：尝鲜选 **8 刀 Plus（¥59.00）**，主力编码选 **30 刀 Premium（¥238.00）**，高频选 **100/200 刀（¥741.00/¥1466.00）**。
